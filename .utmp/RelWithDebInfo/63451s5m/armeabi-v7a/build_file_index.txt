@@ -1,0 +1,2 @@
+D:\Cyber Eye Together\Temp\Test task\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Cyber Eye Together\Temp\Test task\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\FramePacing\CMakeLists.txt
